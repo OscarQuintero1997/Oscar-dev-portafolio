@@ -1,10 +1,11 @@
 import { Component, signal } from '@angular/core';
-import { Navbar } from "./components/navbar/navbar";
-import { Hero } from "./components/hero/hero";
+import { Navbar } from "./features/layout/components/navbar/navbar";
+import { Hero } from "./features/layout/components/hero/hero";
+import { Layout } from "./features/layout/layout";
 
 @Component({
   selector: 'app-root',
-  imports: [ Navbar, Hero],
+  imports: [ Layout ],
   templateUrl: './app.html',
   styleUrl: './app.css'
 })
